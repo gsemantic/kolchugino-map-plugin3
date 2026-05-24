@@ -1,0 +1,24 @@
+.kolchugino-bulk-editor-wrap { max-width: 1200px; }
+.kolchugino-bulk-editor-wrap .description { margin-bottom: 15px; }
+
+/* Попап OpenLayers */
+.ol-popup {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    z-index: 1000;
+}
+.ol-popup:after {
+    content: ''; position: absolute; top: 100%; left: 50%;
+    margin-left: -8px; border: 8px solid transparent; border-top-color: #fff;
+}
+#bulk-edit-form label { font-size: 13px; font-weight: 600; color: #23282d; }
+#bulk-edit-form p { margin: 8px 0; }
+#bulk-edit-form input[readonly] { background: #f0f0f1; }
+#bulk-save-btn { width: 100%; margin-top: 5px; }
+#popup-close:hover { background: #f0f0f1; border-color: #8c8f94; }
+#bulk-edit-form label span[style="color:red"] { font-size: 12px; vertical-align: super; }
+#bulk-edit-form input[readonly] { background: #f8f9fa; cursor: default; }
+#bulk-toggle-mode.active-create { background: #dc3232; border-color: #dc3232; color: #fff; }
+.ol-popup h3 { margin-bottom: 5px !important; }
